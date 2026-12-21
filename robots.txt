@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haydenhomerenovations.com/sitemap.xml
